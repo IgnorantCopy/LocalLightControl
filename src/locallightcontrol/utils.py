@@ -3,7 +3,7 @@ import sys
 
 path_to_key = ""
 if sys.platform.startswith('linux'):
-    path_to_key = "/mnt/c/Users/27344/Desktop/api_key"
+    path_to_key = "/home/nju-student/mkh/api_key"
 elif sys.platform.startswith('win'):
     path_to_key = "C:/Users/27344/Desktop/api_key"
 
